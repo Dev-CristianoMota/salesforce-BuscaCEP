@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Busca CEP" icon-name="custom:custom78">
+        <div class="div-busca">
+            <lightning-input label="CEP" value={cep} onchange={handleCep}></lightning-input>
+            <button class="btnBuscar" onclick={handleBuscarCEP}>
+                Buscar
+            </button>
+        </div>
+        <template if:true={endereco}>
+            <div class="div-resultado">
+                <p><strong>Rua:</strong> {endereco.logradouro}</p>
+                <p><strong>Bairro:</strong> {endereco.bairro}</p>
+                <p><strong>Complemento:</strong> {endereco.complemento}</p>
+                <p><strong>Cidade:</strong> {endereco.localidade}</p>
+                <p><strong>Estado:</strong> {endereco.estado}</p>
+                <p><strong>Região:</strong> {endereco.regiao}</p>
+                <button class="btnCadastrarEndereco" onclick={handleAtualizarEndereco}>
+                    Atualizar Endereço
+                </button>
+            </div>
+        </template>
+        <template if:true={error}>
+            <div class="div-erro">
+                <p>{msgErro}</p>
+            </div>
+        </template>
+    </lightning-card>
+</template>

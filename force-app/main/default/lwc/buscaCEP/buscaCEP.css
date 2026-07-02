@@ -1,0 +1,78 @@
+.div-busca
+{
+    display: flex;
+    flex-direction: column;
+    margin: 3%;
+}
+
+.btnBuscar
+{
+    margin-top: 15px;
+    width: 85px;
+    height: 34px;
+    border-radius: 7px;
+    color: #0250D9;
+    background-color: #FFFFFF;
+    border: 1px solid #b2b3b7;
+    transition: transform 0.2s ease;
+}
+
+.btnBuscar:hover
+{
+    background-color: #0250D9;
+    color: #FFFFFF;
+    border: none;
+    transform: translateY(-1px);
+}
+
+.div-resultado
+{
+    display: flex;
+    flex-direction: column;
+    margin: 3%;
+}
+
+.div-resultado p
+{
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    color: #2e2e2e;
+}
+
+.btnCadastrarEndereco
+{
+    margin-top: 15px;
+    width: 120px;
+    height: 38px;
+    border-radius: 7px;
+    color: #0250D9;
+    background-color: #FFFFFF;
+    border: 1px solid #b2b3b7;
+    transition: transform 0.2s ease;
+}
+
+.btnCadastrarEndereco:hover
+{
+    background-color: #0250D9;
+    color: #FFFFFF;
+    border: none;
+    transform: translateY(-1px);
+}
+
+.div-erro
+{
+    display: flex;
+    flex-direction: column;
+    margin: 3%;
+}
+
+.div-erro p
+{
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(199, 8, 8);
+}
