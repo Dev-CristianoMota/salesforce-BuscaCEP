@@ -50,6 +50,20 @@ force-app/
 5. O endereço é exibido no componente.
 6. O usuário pode atualizar os campos de endereço do objeto Account caso prefira.
 
+## 📸 Demonstração
+
+### Tela Account
+
+![Tela Account](docs/Inicio.png)
+
+### Consulta do CEP
+
+![Consulta do CEP](docs/busca-cep.png)
+
+### Campos Atualizados
+
+![Campos Atualizados](docs/atualizacao-campos.png)
+
 ## 🌐 API utilizada
 
 ViaCEP:
