@@ -71,5 +71,5 @@ https://viacep.com.br/
 
 ## 👨‍💻 Autor
 Cristiano Faria Mota <br>
-Linkedin: www.linkedin.com/in/cristiano-faria-mota-05896a39b <br>
+Linkedin: https://www.linkedin.com/in/cristiano-faria-mota/ <br>
 Perfil Trailblazer: www.salesforce.com/trailblazer/cristianomota
